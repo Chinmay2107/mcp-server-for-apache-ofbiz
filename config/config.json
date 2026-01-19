@@ -11,13 +11,10 @@
   "MCP_SERVER_BASE_URL": "",
   "AUTHZ_SERVER_BASE_URL": "",
   "SCOPES_SUPPORTED": ["mcp:call-tools"],
-  "BACKEND_API_BASE": "https://demo-stable.ofbiz.apache.org",
-  "BACKEND_USER_AGENT": "OFBiz-MCP-server",
+  "BACKEND_API_BASE": "http://localhost:8081/rest/s1",
+  "BACKEND_USER_AGENT": "Moqui-MCP-server",
   "MCP_SERVER_CLIENT_ID": "",
   "MCP_SERVER_CLIENT_SECRET": "",
-  "BACKEND_API_AUDIENCE": "https://demo-stable.ofbiz.apache.org",
-  "BACKEND_API_RESOURCE": "https://demo-stable.ofbiz.apache.org",
   "TOKEN_EXCHANGE_SCOPE": ["ofbiz:use-api"],
-  "BACKEND_API_AUTH": "https://demo-stable.ofbiz.apache.org/rest/auth/token",
-  "BACKEND_ACCESS_TOKEN": ""
+  "BACKEND_ACCESS_TOKEN": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJ1c2VyTG9naW5JZCI6ImNoaW5tYXkuc2hhcm1hIiwicHVycG9zZSI6IkFJIiwiaXNzdWVkQnkiOiJDaGlubWF5IFNoYXJtYSIsImlzcyI6ImxvY2FsaG9zdCIsImV4cCI6MTkyNjQxNzA3NSwiY2F0ZWdvcnkiOiJJTlRFR1JBVElPTiIsImlhdCI6MTc2ODczNzA3NX0.3HUvVw8iH34a5CYSN_LNhhzpNAXw2NDzBnpwldN9I6PS_SxL3shwp2FEQh3VCXtlcoTTAbOYm5vPz67dlVm4wQ"
 }
